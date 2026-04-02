@@ -1,12 +1,13 @@
 {
   "name": "diffshot",
   "version": "0.1.0",
-  "description": "Visual screenshot diff for web apps",
+  "description": "Visual screenshot diff for web apps — git diff but for pixels",
   "bin": {
     "diffshot": "./bin/diffshot.js"
   },
   "scripts": {
-    "test": "echo \"No tests yet\""
+    "test": "echo \"No tests yet\"",
+    "prepare": "npx playwright install chromium --with-deps"
   },
   "dependencies": {
     "chalk": "^5.3.0",
@@ -20,6 +21,31 @@
   "engines": {
     "node": ">=18.0.0"
   },
-  "keywords": ["screenshot", "diff", "visual", "testing", "cli"],
-  "license": "MIT"
+  "keywords": [
+    "screenshot",
+    "diff",
+    "visual",
+    "testing",
+    "regression",
+    "cli",
+    "playwright",
+    "frontend",
+    "ui",
+    "pixels"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/Anti-Alpha/diffshot#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Anti-Alpha/diffshot"
+  },
+  "bugs": {
+    "url": "https://github.com/Anti-Alpha/diffshot/issues"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ]
 }
